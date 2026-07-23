@@ -4,7 +4,7 @@ This is a small practice project for learning how to open a Pull Request on GitH
 
 ## About
 
-This repositroy was created to walk through the full workflow:
+This repository was created to walk through the full workflow:
 
 1. Make a change on a branch
 2. Push the branch
